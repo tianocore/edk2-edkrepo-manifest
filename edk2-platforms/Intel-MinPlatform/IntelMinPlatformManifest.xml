@@ -29,37 +29,25 @@
       <AlwaysInclude>FatPkg|IntelFsp2Pkg|IntelFsp2WrapperPkg</AlwaysInclude>
       <AlwaysInclude>MdeModulePkg|MdePkg|NetworkPkg|PcAtChipsetPkg|SecurityPkg</AlwaysInclude>
       <AlwaysInclude>ShellPkg|SourceLevelDebugPkg|UefiCpuPkg|FmpDevicePkg|CryptoPkg</AlwaysInclude>
-      <AlwaysInclude>OvmfPkg|PrmPkg|RedfishPkg|SignedCapsulePkg|StandaloneMmPkg</AlwaysInclude>
+      <AlwaysInclude>OvmfPkg|PrmPkg|RedfishPkg|StandaloneMmPkg</AlwaysInclude>
       <AlwaysInclude>UefiPayloadPkg|UnitTestFrameworkPkg</AlwaysInclude>
     </SparseData>
     <SparseData remote="Edk2PlatformsRepo">
       <AlwaysInclude>Drivers</AlwaysInclude>
       <AlwaysInclude>Features</AlwaysInclude>
       <AlwaysInclude>Platform/Intel/*.*</AlwaysInclude>
-      <AlwaysInclude>Platform/Intel/MinPlatformPkg|Platform/Intel/BoardModulePkg</AlwaysInclude>
-      <AlwaysInclude>Platform/Intel/AlderlakeOpenBoardPkg|Platform/Intel/CometlakeOpenBoardPkg</AlwaysInclude>
-      <AlwaysInclude>Platform/Intel/EaglestreamOpenBoardPkg|Platform/Intel/KabylakeOpenBoardPkg</AlwaysInclude>
-      <AlwaysInclude>Platform/Intel/PurleyOpenBoardPkg|Platform/Intel/SimicsOpenBoardPkg</AlwaysInclude>
-      <AlwaysInclude>Platform/Intel/TigerlakeOpenBoardPkg|Platform/Intel/WhiskeylakeOpenBoardPkg</AlwaysInclude>
-      <AlwaysInclude>Platform/Intel/WhitleyOpenBoardPkg</AlwaysInclude>
+      <AlwaysInclude>Platform/MinPlatformPkg</AlwaysInclude>
+      <AlwaysInclude>Platform/Intel/BoardModulePkg</AlwaysInclude>
+      <AlwaysInclude>Platform/Intel/AlderlakeOpenBoardPkg|Platform/Intel/SimicsOpenBoardPkg</AlwaysInclude>
       <AlwaysInclude>Platform/Intel/Tools</AlwaysInclude>
       <AlwaysInclude>Silicon/Intel/IntelSiliconPkg</AlwaysInclude>
-      <AlwaysInclude>Silicon/Intel/AlderlakeSiliconPkg|Silicon/Intel/CoffeelakeSiliconPkg</AlwaysInclude>
-      <AlwaysInclude>Silicon/Intel/EaglestreamSiliconPkg|Silicon/Intel/KabylakeSiliconPkg</AlwaysInclude>
-      <AlwaysInclude>Silicon/Intel/PurleyRefreshSiliconPkg|Silicon/Intel/SimicsIch10Pkg</AlwaysInclude>
-      <AlwaysInclude>Silicon/Intel/SimicsX58SktPkg|Silicon/Intel/TigerlakeSiliconPkg</AlwaysInclude>
-      <AlwaysInclude>Silicon/Intel/WhitleySiliconPkg</AlwaysInclude>
+      <AlwaysInclude>Silicon/Intel/AlderlakeSiliconPkg</AlwaysInclude>
+      <AlwaysInclude>Silicon/Intel/SimicsIch10Pkg|Silicon/Intel/SimicsX58SktPkg</AlwaysInclude>
       <AlwaysInclude>Silicon/Intel/Tools</AlwaysInclude>
     </SparseData>
     <SparseData remote="Edk2NonOsiRepo">
       <AlwaysInclude>Drivers/ASpeed/ASpeedGopBinPkg</AlwaysInclude>
-      <AlwaysInclude>Platform/Intel/KabylakeOpenBoardBinPkg|Platform/Intel/EaglestreamOpenBoardBinPkg</AlwaysInclude>
-      <AlwaysInclude>Platform/Intel/WhitleyOpenBoardBinPkg</AlwaysInclude>
-      <AlwaysInclude>Silicon/Intel/AlderlakeSiliconBinPkg|Silicon/Intel/CoffeelakeSiliconBinPkg</AlwaysInclude>
-      <AlwaysInclude>Silicon/Intel/CometlakeSiliconBinPkg|Silicon/Intel/EaglestreamSiliconBinPkg</AlwaysInclude>
-      <AlwaysInclude>Silicon/Intel/KabylakeSiliconBinPkg|Silicon/Intel/PurleySiliconBinPkg</AlwaysInclude>
-      <AlwaysInclude>Silicon/Intel/SimicsIch10BinPkg|Silicon/Intel/TigerlakeSiliconBinPkg</AlwaysInclude>
-      <AlwaysInclude>Silicon/Intel/WhitleySiliconBinPkg</AlwaysInclude>
+      <AlwaysInclude>Silicon/Intel/AlderlakeSiliconBinPkg|Silicon/Intel/SimicsIch10BinPkg</AlwaysInclude>
     </SparseData>
   </SparseCheckout>
 
